@@ -1,0 +1,110 @@
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; font-family: "Segoe UI", Roboto, Arial, sans-serif; color: #222; background: #fffdfa; }
+
+.page {
+  max-width: 960px;
+  margin: 18px auto;
+  border: 6px solid #e9d9c0;   
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 4px solid #e9d9c0;
+  padding: 10px 16px;
+}
+
+.header-inner {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.logo {
+  width: 120px;
+}
+
+.site-title h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #c66d00;          
+}
+
+.site-title .tagline {
+  margin: 4px 0 0 0;
+  font-size: 0.95rem;
+  color: #6b4f2b;
+}
+
+.content {
+  display: flex;
+  background: #fffaf0;
+}
+
+.col { display: flex; flex-direction: column;  }
+
+.left-col { flex: 2 1 0%; }
+.right-col { flex: 1 1 0%; }
+
+.card {
+  background: #fff;
+  border: 2px solid #e9d9c0;
+}
+
+.speakers h2 {
+  color: #c66d00;
+  font-size: 1.05rem;
+  padding-bottom: 8px;
+}
+
+.speakers-list {
+  list-style: none;
+  padding: 8px 0 0 0;
+  margin: 0;
+}
+
+.speakers-list li {
+  margin: 6px 0;
+  font-size: 0.97rem;
+}
+
+.speakers-list a {
+  color: #0b5db7;
+  text-decoration: none;
+}
+.speakers-list a:hover { text-decoration: underline; }
+
+.promo h3 { margin: 0 0 8px 0; color: #c66d00; }
+.contact { font-size: 0.95rem; margin-top: 8px; }
+
+.lecture h2 { margin-top: 0; color: #c66d00; font-size: 1.05rem; }
+.note-block h4 { margin: 8px 0 6px; font-size: 0.95rem; color: #6b4f2b; }
+.small-print { margin-top: 12px; font-size: 0.85rem; color: #666; text-align: center; }
+
+.site-footer {
+  border-top: 4px solid #e9d9c0;
+  background: #fff;
+  padding: 10px 16px;
+  text-align: left;
+  font-size: 0.85rem;
+  color: #6b4f2b;
+}
+
+@media (max-width: 900px) {
+  .page { margin: 12px; }
+  .logo { width: 100px; }
+  .content { gap: 12px; padding: 12px; }
+}
+
+@media (max-width: 680px) {
+  .content {
+    flex-direction: column;
+  }
+  .left-col, .right-col { flex: 1 1 auto; }
+  .header-inner { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .logo { width: 90px; }
+  .site-title h1 { font-size: 1.25rem; }
+}

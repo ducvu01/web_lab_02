@@ -1,0 +1,44 @@
+
+.site {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header,
+.site-footer {
+
+  border: 2px solid #e5d4ac;
+  padding: 12px 16px;
+}
+
+.site-content {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  flex: 1 1 auto;         
+  background: #ffeecd;
+}
+
+.sidebar {
+  background: #fff;
+  padding: 12px;
+}
+
+.main {
+  background: white;
+  padding: 16px;
+}
+
+
+@media (max-width: 1000px) {
+  .sidebar { flex-basis: 160px; }
+}
+
+@media (max-width: 700px) {
+  .site-content {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+  }
+}
